@@ -1,0 +1,9 @@
+output/
+pexels_cache/
+rushes/
+music/
+.montage_history.json
+__pycache__/
+*.pyc
+.venv/
+bin/rclone
